@@ -1,44 +1,25 @@
 {
-  "name": "my-project",
-  "version": "0.0.0",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "deploy": "gh-pages -d dist",
-    "preview": "vite preview",
-    "lint": "eslint . --fix",
-    "format": "prettier --write src/"
-  },
   "dependencies": {
-    "@element-plus/icons-vue": "^2.3.1",
-    "@vue/shared": "3.5.13",
-    "@vueuse/core": "^13.3.0",
-    "axios": "^1.9.0",
-    "element-plus": "^2.9.10",
-    "file-saver": "^2.0.5",
-    "pinia": "^3.0.1",
-    "quill": "^2.0.3",
-    "responsivevoice": "^0.4.1",
-    "three": "^0.176.0",
-    "vue": "^3.5.13",
-    "vue-router": "^4.5.0",
-    "vue3-quill": "^0.3.1"
+    "axios": "^1.10.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "list": "^2.0.19",
+    "multer": "^2.0.2",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.14.1",
+    "node-fetch": "2",
+    "pdf2docx": "^0.0.0"
   },
-  "devDependencies": {
-    "@eslint/js": "^9.22.0",
-    "@vitejs/plugin-vue": "^5.2.3",
-    "@vue/eslint-config-prettier": "^10.2.0",
-    "eslint": "^9.22.0",
-    "eslint-plugin-vue": "~10.0.0",
-    "gh-pages": "^6.3.0",
-    "globals": "^16.0.0",
-    "prettier": "3.5.3",
-    "sass-embedded": "^1.89.0",
-    "unplugin-auto-import": "^19.2.0",
-    "unplugin-vue-components": "^28.5.0",
-    "vite": "^7.1.2",
-    "vite-plugin-vue-devtools": "^7.7.2"
-  }
+  "name": "fullstack-dev",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": ""
 }
